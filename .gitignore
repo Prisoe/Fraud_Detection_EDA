@@ -1,0 +1,24 @@
+# Dataset (too large for git — download from Kaggle)
+data/raw/creditcard.csv
+data/raw/*.csv
+
+# Model artifacts (tracked via MLflow/registry, not git)
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
